@@ -3,6 +3,13 @@
 **Kevin Yifan Jiang** — Tsinghua International School, Beijing, China
 Advisor: Prof. Haixing Miao, Tsinghua University
 
+## How to read this repository
+
+1. `experiment_video.mp4` — 23 seconds, the assembled instrument holding the mass in
+   closed-loop levitation.
+2. `defense_slides.pdf` — 32 slides, the short version of the whole project.
+3. `Jiang_Kevin_Yifan_thesis.pdf` — 80 pages, the full analysis and measurements.
+
 ## What this is
 
 A vertical seismometer in which the proof mass is levitated by the axial repulsion of two
@@ -17,12 +24,14 @@ commercial geophone.
 | File | Description |
 |---|---|
 | `Jiang_Kevin_Yifan_thesis.pdf` | Full manuscript, 80 pages, English (November 2026) |
-| `experiment_video.mp4` | 23 s clip of the assembled instrument running in closed-loop levitation |
+| `experiment_video.mp4` | 23 s clip of the instrument in closed-loop levitation |
+| `defense_slides.pdf` | 32 slides from the final-round defence (November 2026) |
 
 ## Hardware
 
 - Coil actuator: 40 mm diameter x 40 mm, 1795 turns, 7.9 ohm DC, 58.5 mH.
-- Sm2Co17 permanent magnets, axial repulsion, magnetic stiffness ~2.06 kN/m, 2 mm working gap.
+- Sm2Co17 permanent magnets in axial repulsion; magnetic stiffness ~2.06 kN/m;
+  2 mm working gap.
 - Differential capacitive displacement bridge with synchronous demodulation.
 - Analog PID controller (SRS SIM960), P = 6, I = 0.1 s^-1, D = 0.06 s.
 - Data acquisition: Moku:Lab at 200 Hz; reference channel from a commercial T120 geophone.
